@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://midnightwingman.com/sitemap.xml
